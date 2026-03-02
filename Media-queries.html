@@ -1,0 +1,144 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=
+    , initial-scale=1.0"> 
+    <title>Css media queries</title> 
+</head>
+<style>
+    
+    body {
+       
+        background-color: black;
+        /* Sayfa arka planını siyah yapar */
+        color: white;
+        /* Varsayılan metin rengini beyaz yapar */
+
+    }
+
+    /* body stil bloğunu kapatır */
+
+    /* @media (max-width: 992px) and (min-width: 769px) {  bu aralıkta (tablet-yatay / küçük laptop) stilleri uygular
+        body {  body etiketi için stil bloğunu başlatır
+            background-color: lightblue;  arka plan rengini açık mavi yapar
+        }  body stil bloğunu kapatır
+    }  bu media query bloğunu kapatır
+    @media (max-width: 768px) {  768px ve altı ekranlarda (tablet/mobil) stilleri uygular
+        body {  body etiketi için ikinci stil bloğunu başlatır
+            background-color: lightpink;  arka plan rengini açık pembe yapar
+        }  body stil bloğunu kapatır
+    } */
+    /* ikinci media query bloğunu kapatır */
+    h1 {
+        /* Tüm h1 başlıkları için ortak stil bloğunu başlatır */
+        display: none;
+        /* Başlangıçta tüm h1 öğelerini gizler */
+    }
+
+    /* h1 ortak stil bloğunu kapatır */
+
+    @media (min-width: 1200px) {
+
+        /* 1200px ve üzeri büyük ekranlar için kuralları uygular */
+        .large-screen {
+            /* large-screen sınıfını bu aralıkta görünür yapacak bloğu başlatır */
+
+            background-color: black;
+            /* Bu başlığın arka planını siyah yapar */
+            display: block;
+            /* Bu başlığı görünür hale getirir */
+            color: white;
+            /* Başlık metnini beyaz yapar */
+        }
+
+        /* .large-screen stil bloğunu kapatır */
+    }
+
+    /* 1200px+ media query bloğunu kapatır */
+
+    @media (min-width: 1025px) and (max-width: 1199px) {
+
+        /* Masaüstü ekran aralığı için kuralları uygular */
+        .desktop {
+            /* desktop sınıfını bu aralıkta görünür yapacak bloğu başlatır */
+            background-color: black;
+            /* Bu başlığın arka planını siyah yapar */
+            display: block;
+            /* Bu başlığı görünür hale getirir */
+            color: white;
+            /* Başlık metnini beyaz yapar */
+        }
+
+        /* .desktop stil bloğunu kapatır */
+    }
+
+    /* masaüstü media query bloğunu kapatır */
+
+    @media (min-width: 769px) and (max-width: 1024px) {
+
+        /* Küçük laptop/tablet-yatay aralığı için kuralları uygular */
+        .laptopdesktop {
+            /* laptopdesktop sınıfını bu aralıkta görünür yapacak bloğu başlatır */
+            background-color: black;
+            /* Bu başlığın arka planını siyah yapar */
+            display: block;
+            /* Bu başlığı görünür hale getirir */
+            color: white;
+            /* Başlık metnini beyaz yapar */
+        }
+
+        /* .laptopdesktop stil bloğunu kapatır */
+
+    }
+
+    /* laptopdesktop media query bloğunu kapatır */
+
+    @media (min-width: 481px) and (max-width: 768px) {
+
+        /* Tablet ekran aralığı için kuralları uygular */
+        .tablet {
+            /* tablet sınıfını bu aralıkta görünür yapacak bloğu başlatır */
+            background-color: black;
+            /* Bu başlığın arka planını siyah yapar */
+            display: block;
+            /* Bu başlığı görünür hale getirir */
+            color: white;
+            /* Başlık metnini beyaz yapar */
+        }
+
+        /* .tablet stil bloğunu kapatır */
+    }
+
+    /* tablet media query bloğunu kapatır */
+
+    @media (max-width: 480px) {
+
+        /* 480px ve altı mobil ekranlar için kuralları uygular */
+        .mobile {
+            /* mobile sınıfını bu aralıkta görünür yapacak bloğu başlatır */
+            background-color: black;
+            /* Bu başlığın arka planını siyah yapar */
+            display: block;
+            /* Bu başlığı görünür hale getirir */
+            color: white;
+            /* Başlık metnini beyaz yapar */
+        }
+
+        /* .mobile stil bloğunu kapatır */
+    }
+
+    /* mobil media query bloğunu kapatır */
+</style> <!-- CSS stil bölümünü kapatır -->
+
+<body> <!-- Sayfanın görünen içerik bölümünü başlatır -->
+    <h1 class="mobile">mobile</h1> <!-- Mobil aralıkta gösterilecek başlık -->
+    <h1 class="tablet">tablet</h1> <!-- Tablet aralığında gösterilecek başlık -->
+    <h1 class="laptopdesktop">laptopdesktop</h1> <!-- 769-1024 aralığında gösterilecek başlık -->
+    <h1 class="desktop">desktop</h1> <!-- 1025-1199 aralığında gösterilecek başlık -->
+    <h1 class="large-screen">large-screen</h1> <!-- 1200px ve üzeri ekranda gösterilecek başlık -->
+
+</body> <!-- body bölümünü kapatır -->
+
+</html> <!-- HTML belgesini kapatır -->
